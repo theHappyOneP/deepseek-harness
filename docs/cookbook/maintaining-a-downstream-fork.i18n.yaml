@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for maintaining-a-downstream-fork.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/cookbook/maintaining-a-downstream-fork.md
+/cookbook-maintaining-a-downstream-fork:
+  en: 4c3c49c5e748ed46
+  zh: 4b148212116016f2
+/cookbook-maintaining-a-downstream-fork/summary:
+  en: 4b8112cf20451ace
+  zh: c3d808def790b5de
+/cookbook-maintaining-a-downstream-fork/1-keep-branch-responsibilities-separate:
+  en: 81e5d75b0567ae77
+  zh: a49427385f02cdbf
+/cookbook-maintaining-a-downstream-fork/2-verify-the-checkout-before-an-update:
+  en: 7a9e58afaecda768
+  zh: 7abfa8780bc26738
+/cookbook-maintaining-a-downstream-fork/3-synchronize-the-upstream-mirror:
+  en: c520a09e8ed79eb3
+  zh: b1d3aa7d27c81875
+/cookbook-maintaining-a-downstream-fork/4-integrate-upstream-through-a-reviewable-branch:
+  en: 89a526a47aaa1a22
+  zh: e3e68643867cbfe2
+/cookbook-maintaining-a-downstream-fork/5-verify-the-candidate-at-the-right-level:
+  en: 05e5b61e87271464
+  zh: 0772e8b781b778f8
+/cookbook-maintaining-a-downstream-fork/6-promote-a-verified-integration:
+  en: 777fe059b05accfd
+  zh: 45abb761d2a19579
+/cookbook-maintaining-a-downstream-fork/7-make-downstream-changes-safely:
+  en: fc3ff4b1795ba9ea
+  zh: 50f66c8b5c6e480e
+/cookbook-maintaining-a-downstream-fork/8-recover-without-destroying-evidence:
+  en: b010366f091b060e
+  zh: 1a2e600b83d9f9f6
+/cookbook-maintaining-a-downstream-fork/further-exploration:
+  en: 6b5663e5d6fb1918
+  zh: 044cf19d44d75801
